@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Code Compiler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Write a program to find factorial of a number</h2>
+
+  <label for="languageSelect">Choose Language:</label>
+  <select id="languageSelect">
+    <option value="python">Python</option>
+    <option value="javascript">Javascript</option>
+    <option value="c">C</option>
+    <option value="cpp">CPP</option>
+    <option value="java">Java</option>
+  </select>
+
+  <br><br>
+
+  <textarea id="codeArea" rows="15" cols="70"># Write your code here</textarea>
+  <br><br>
+
+  <button id="compileBtn">Compile</button>
+
+  <pre id="output" class="console">OUTPUT:</pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
